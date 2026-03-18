@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+  <title>CekDiskon</title>
+</head>
+<body>
+  <header class="header">
+    <img src="icons/icon48.png" alt="" class="header-icon" width="16" height="16">
+    <div class="header-text">
+      <h1 class="header-title">CekDiskon</h1>
+      <p class="header-subtitle">Cek diskon asli sebelum beli</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="stats-card" aria-live="polite">
+      <div class="stat-row">
+        <span class="stat-icon">&#128737;</span>
+        <div class="stat-text">
+          <span id="fake-count" class="stat-number">0</span>
+          <span class="stat-label">diskon palsu terdeteksi</span>
+        </div>
+      </div>
+      <div class="stat-row">
+        <span class="stat-icon">&#128230;</span>
+        <div class="stat-text">
+          <span id="tracked-count" class="stat-number">0</span>
+          <span class="stat-label">produk dilacak</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="watchlist-section">
+      <h2 class="watchlist-heading">Daftar Pantau</h2>
+      <div id="watchlist-container" class="watchlist-container"></div>
+      <p id="empty-state" class="empty-state">
+        Belum ada produk dipantau. Kunjungi Shopee atau Tokopedia untuk mulai memantau harga.
+      </p>
+    </section>
+
+    <button id="master-toggle" class="master-toggle" aria-label="Nonaktifkan CekDiskon">
+      Nonaktifkan CekDiskon
+    </button>
+
+    <div id="rate-prompt" class="rate-prompt" hidden>
+      <p class="rate-text">CekDiskon membantu? Beri rating di Chrome Web Store</p>
+      <div class="rate-actions">
+        <a id="rate-link" class="rate-btn rate-btn-primary" href="#" target="_blank" rel="noopener">Beri Rating</a>
+        <button id="rate-dismiss" class="rate-btn rate-btn-secondary">Nanti Saja</button>
+      </div>
+    </div>
+
+    <div id="warning-banner" class="warning-banner" hidden>
+      <p class="warning-text">CekDiskon mungkin tidak berfungsi. Platform mungkin telah diperbarui tata letaknya. Periksa pembaruan ekstensi.</p>
+    </div>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

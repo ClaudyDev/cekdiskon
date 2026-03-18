@@ -1,0 +1,375 @@
+/* CekDiskon — Popup Styles */
+
+:root {
+  --primary: #E74C3C;
+  --primary-dark: #C0392B;
+  --success: #057642;
+  --shopee-orange: #EE4D2D;
+  --tokopedia-green: #42B549;
+  --bg: #FFFFFF;
+  --card-bg: #F5F5F5;
+  --text-primary: #212121;
+  --text-muted: #757575;
+  --border: #E0E0E0;
+  --error: #CC1016;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 340px;
+  min-height: 420px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 16px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.header-icon {
+  flex-shrink: 0;
+}
+
+.header-text {
+  flex: 1;
+}
+
+.header-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.header-subtitle {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Main */
+main {
+  padding: 16px;
+}
+
+/* Stats Card */
+.stats-card {
+  background: var(--card-bg);
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stat-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stat-icon {
+  font-size: 18px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.stat-text {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.stat-number {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+/* Watchlist Section */
+.watchlist-section {
+  margin-bottom: 12px;
+}
+
+.watchlist-heading {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.watchlist-container {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow-y: auto;
+  max-height: 250px;
+}
+
+.watchlist-container:empty {
+  display: none;
+}
+
+.empty-state {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-muted);
+  text-align: center;
+  padding: 16px 8px;
+  line-height: 1.5;
+}
+
+/* Watchlist Item */
+.watchlist-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.watchlist-item:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: -2px;
+}
+
+.watchlist-item:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: -2px;
+}
+
+.watchlist-item:hover {
+  background: var(--card-bg);
+}
+
+.watchlist-item + .watchlist-item {
+  border-top: 1px solid var(--border);
+}
+
+.watchlist-thumb {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0;
+  background: var(--card-bg);
+}
+
+.watchlist-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.watchlist-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 2px;
+}
+
+.watchlist-price-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.watchlist-price {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.watchlist-change {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.watchlist-change--down {
+  color: var(--success);
+}
+
+.watchlist-change--up {
+  color: var(--primary);
+}
+
+/* Platform Badge */
+.platform-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 3px;
+  color: #FFFFFF;
+  line-height: 1.4;
+}
+
+.platform-badge--shopee {
+  background: var(--shopee-orange);
+}
+
+.platform-badge--tokopedia {
+  background: var(--tokopedia-green);
+}
+
+/* Remove Button */
+.watchlist-remove {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 3px 8px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.watchlist-remove:hover {
+  color: var(--error);
+  border-color: var(--error);
+}
+
+.watchlist-remove:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Master Toggle */
+.master-toggle {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+  background: var(--bg);
+  border: 2px solid var(--primary);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+  margin-bottom: 12px;
+}
+
+.master-toggle:hover {
+  background: var(--primary);
+  color: var(--bg);
+}
+
+.master-toggle:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.master-toggle.toggle-off {
+  background: var(--primary);
+  color: var(--bg);
+}
+
+.master-toggle.toggle-off:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+/* Rate Prompt */
+.rate-prompt {
+  background: var(--card-bg);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+}
+
+.rate-prompt[hidden] {
+  display: none;
+}
+
+.rate-text {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.rate-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.rate-btn {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 16px;
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+}
+
+.rate-btn:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.rate-btn-primary {
+  background: var(--primary);
+  color: var(--bg);
+}
+
+.rate-btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.rate-btn-secondary {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+
+.rate-btn-secondary:hover {
+  background: var(--card-bg);
+}
+
+/* Warning Banner */
+.warning-banner {
+  background: #FFF3F3;
+  border: 1px solid var(--error);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+}
+
+.warning-banner[hidden] {
+  display: none;
+}
+
+.warning-text {
+  font-size: 12px;
+  color: var(--error);
+  line-height: 1.5;
+}

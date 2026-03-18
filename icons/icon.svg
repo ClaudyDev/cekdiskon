@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Price tag body -->
+  <path d="M20 10 L80 10 L110 40 L110 90 Q110 100 100 100 L30 100 Q20 100 20 90 Z" fill="#E74C3C"/>
+  <!-- Price tag hole -->
+  <circle cx="38" cy="28" r="7" fill="white"/>
+  <!-- Price tag string notch -->
+  <path d="M20 10 L38 21 L38 35 L20 20 Z" fill="#C0392B"/>
+  <!-- Shield body -->
+  <path d="M64 55 L90 63 L90 85 Q90 102 64 112 Q38 102 38 85 L38 63 Z" fill="white"/>
+  <!-- Checkmark -->
+  <polyline points="50,85 60,95 80,70" fill="none" stroke="#E74C3C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
